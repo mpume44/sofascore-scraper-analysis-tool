@@ -1,6 +1,6 @@
 # Sofascore Scraper + Analytics
 
-PSL (South African 1st division) data stored for the purpose of large scale analysis is largely not available anywhere on the internet unless you are able to pay for access to an api. I built this to gather football match event data and store it for the purpose of analysis in python. Using this tool I was able to gather and store all available player data for the PSL on Sofascore in a cloud db. Using this data I performed analysis comparing thousands of data points multiple seasons.
+PSL (South African 1st division) data stored for the purpose of large scale analysis is largely not available anywhere on the internet unless you are able to pay for access to an api. I built this to gather football match event data and store it for the purpose of analysis in Python. Using this tool I was able to gather and store all available player data for the PSL on Sofascore in a Neon cloud database. Using the scraped data I performed analysis on players comparing thousands of data points across multiple seasons.
 
 It has two Jupyter notebooks:
 
