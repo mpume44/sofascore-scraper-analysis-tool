@@ -1,12 +1,12 @@
-# Sofascore Player Analytics
+# Sofascore Scraper + Analytics
 
-I built this to answer a simple question: which players really drive results, beyond goals, assists and ratings?
+PSL (South African 1st division) data stored for the purpose of large scale analysis is largely not available anywhere on the internet unless you are able to pay for access to an api. I built this to gather football match event data and store it for the purpose of analysis in python. Using this tool I was able to gather and store all available player data for the PSL on Sofascore in a cloud db. Using this data I performed analysis comparing thousands of data points multiple seasons.
 
 It has two Jupyter notebooks:
 
 | Notebook | What it does |
 |---|---|
-| `sofascore_scraper_v2.ipynb` | Collects matches, odds, team stats and player stats from Sofascore into Postgres |
+| `sofascore_scraper.ipynb` | Scrapes match data, odds, team stats and player stats from Sofascore and stores it in a free cloud Postgres database |
 | `sofascore_analytics.ipynb` | Turns that data into charts, player reports and comparisons |
 
 No data is included. You use your own database.
